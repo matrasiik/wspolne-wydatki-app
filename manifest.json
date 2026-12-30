@@ -1,0 +1,15 @@
+{
+  "short_name": "Wydatki",
+  "name": "Wspólne wydatki",
+  "description": "Rozliczanie wspólnych wydatków grupy: salda i proponowane przelewy.",
+  "lang": "pl",
+  "icons": [
+    { "src": "logo192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "logo512.png", "type": "image/png", "sizes": "512x512" }
+  ],
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "theme_color": "#0E1117",
+  "background_color": "#0E1117"
+}

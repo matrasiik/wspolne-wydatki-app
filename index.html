@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Wspólne wydatki</title>
+    <!-- Aplikacja na ekranie głównym iPhone'a: pełny ekran, ciemny pasek stanu, własna ikona i nazwa. -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="Wydatki" />
+    <meta name="theme-color" content="#0E1117" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.json" />
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+        background-color: #0E1117;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+    <!-- Service worker zapisuje aplikację w telefonie przy pierwszym otwarciu, żeby działała bez internetu.
+         Tylko przez HTTPS — na lokalnym serwerze deweloperskim go nie ma. -->
+    <script>
+      if ('serviceWorker' in navigator && location.protocol === 'https:') {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('sw.js').catch((blad) => console.error('Service worker:', blad));
+        });
+      }
+    </script>
+  <meta name="theme-color" content="#0E1117">
+<link rel="icon" href="/wspolne-wydatki-app/favicon.ico"/></head>
+
+  <body>
+    <noscript> Aby korzystać z aplikacji, włącz obsługę JavaScriptu. </noscript>
+    <div id="root"></div>
+  <script src="/wspolne-wydatki-app/_expo/static/js/web/index-c226f00d4ee2b5719b17b6a4d5ed4349.js" defer></script>
+</body>
+</html>
